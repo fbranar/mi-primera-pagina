@@ -1,34 +1,56 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Mi página pro</title>
+    <title>Mi portafolio</title>
 
     <style>
         body {
-            background-color: #0f172a;
-            font-family: Arial, sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
             margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: white;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
         }
 
         .card {
-            background-color: white;
-            padding: 30px;
+            background-color: #1e293b;
+            padding: 25px;
             border-radius: 15px;
-            width: 300px;
             text-align: center;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            margin-top: 40px;
+        }
+
+        img {
+            width: 120px;
+            border-radius: 50%;
+            margin-bottom: 15px;
         }
 
         h1 {
-            margin-bottom: 10px;
+            margin: 10px 0;
         }
 
         p {
-            color: #555;
+            color: #cbd5f5;
+        }
+
+        .section {
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        .skills span {
+            display: inline-block;
+            background-color: #2563eb;
+            padding: 8px 12px;
+            border-radius: 8px;
+            margin: 5px;
+            font-size: 14px;
         }
 
         button {
@@ -42,25 +64,47 @@
         }
 
         button:hover {
-            background-color: #ef4444;
+            background-color: #16a34a;
         }
     </style>
 </head>
 
 <body>
 
-    <div class="card">
-        <h1>Hola, soy Fernando</h1>
-        <p>Estoy aprendiendo programación 🚀</p>
+<div class="container">
 
-        <button onclick="saludar()">VTAL</button>
+    <div class="card">
+        <img src="https://media-qro3-1.cdn.whatsapp.net/v/t61.24694-24/534424497_1448411542918117_2173455147746315952_n.jpg?ccb=11-4&oh=01_Q5Aa4QFNXcFo0tMtPb63nanLLUXQSAuN8pEuKetn701zY48OBg&oe=69E38AAD&_nc_sid=5e03e0&_nc_cat=104" alt="foto">
+
+        <h1>Hola, soy Fernando</h1>
+        <p>Estoy aprendiendo programación y open source 🚀</p>
+
+        <button onclick="saludar()">Contáctame</button>
     </div>
 
-    <script>
-        function saludar() {
-            alert("Pues VT a LA VRG 💪");
-        }
-    </script>
+    <div class="section">
+        <h2>Sobre mí</h2>
+        <p>Soy principiante en programación pero estoy aprendiendo rápido.</p>
+	<p>Aunque no lo crean las porras de los amigos valen mucho</p>
+    </div>
+
+    <div class="section">
+        <h2>Habilidades</h2>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+	    <span>GitHub</span>
+        </div>
+    </div>
+
+</div>
+
+<script>
+function saludar() {
+    alert("Gracias por visitar mi página 😎");
+}
+</script>
 
 </body>
 </html>
